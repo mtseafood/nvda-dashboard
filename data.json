@@ -1,40 +1,40 @@
 {
-  "updated": "2026-12-18 14:10 TWN",
+  "updated": "2026-12-21 14:48 TWN",
   "stocks": {
     "NVDA": {
-      "marketCap": "$3.31T",
+      "marketCap": "$3.39T",
       "trailingPE": "14.8x",
-      "forwardPE": "8.3x",
-      "eps": "$9.31",
+      "forwardPE": "8.5x",
+      "eps": "$9.54",
       "grossMargin": "74.9%",
       "revenue": "$361.8B",
       "beta": "2.32",
       "debtEquity": "14.5%",
       "dividendYield": "73.0%",
-      "targetPrice": "$232.07",
+      "targetPrice": "$231.21",
       "low52": 118.25,
       "high52": 243.37,
-      "avgTarget": 232.07
+      "avgTarget": 231.21
     },
     "TSLA": {
-      "marketCap": "$1.49T",
-      "trailingPE": "417.8x",
-      "forwardPE": "173.7x",
-      "eps": "$0.90",
+      "marketCap": "$1.55T",
+      "trailingPE": "414.0x",
+      "forwardPE": "182.6x",
+      "eps": "$0.95",
       "grossMargin": "19.3%",
       "revenue": "$103.6B",
       "beta": "1.71",
       "debtEquity": "18.3%",
       "dividendYield": "—",
-      "targetPrice": "$406.72",
+      "targetPrice": "$406.91",
       "low52": 297.38,
       "high52": 498.83,
-      "avgTarget": 406.72
+      "avgTarget": 406.91
     },
     "AMD": {
-      "marketCap": "$839.4B",
-      "trailingPE": "108.4x",
-      "forwardPE": "28.8x",
+      "marketCap": "$848.8B",
+      "trailingPE": "109.6x",
+      "forwardPE": "29.1x",
       "eps": "$4.68",
       "grossMargin": "56.0%",
       "revenue": "$45.4B",
@@ -47,29 +47,29 @@
       "avgTarget": 643.13
     },
     "MU": {
-      "marketCap": "$975.8B",
+      "marketCap": "$911.7B",
       "trailingPE": "7.8x",
-      "forwardPE": "4.2x",
-      "eps": "$110.86",
-      "grossMargin": "80.7%",
-      "revenue": "$133.2B",
+      "forwardPE": "3.9x",
+      "eps": "$103.97",
+      "grossMargin": "84.6%",
+      "revenue": "$183.2B",
       "beta": "2.46",
-      "debtEquity": "3.7%",
+      "debtEquity": "2.6%",
       "dividendYield": "7.0%",
-      "targetPrice": "$1,394.58",
-      "low52": 245.0,
+      "targetPrice": "$1,298.69",
+      "low52": 268.29,
       "high52": 1255.0,
-      "avgTarget": 1394.58
+      "avgTarget": 1298.69
     },
     "AVGO": {
-      "marketCap": "$1.86T",
-      "trailingPE": "41.6x",
+      "marketCap": "$1.87T",
+      "trailingPE": "41.8x",
       "forwardPE": "12.7x",
       "eps": "$9.36",
       "grossMargin": "74.1%",
       "revenue": "$106.5B",
       "beta": "1.50",
-      "debtEquity": "50.9%",
+      "debtEquity": "51.9%",
       "dividendYield": "74.0%",
       "targetPrice": "$502.07",
       "low52": 278.0,
@@ -77,10 +77,10 @@
       "avgTarget": 502.07
     },
     "MRVL": {
-      "marketCap": "$159.0B",
-      "trailingPE": "54.9x",
+      "marketCap": "$157.6B",
+      "trailingPE": "109.5x",
       "forwardPE": "20.2x",
-      "eps": "$3.22",
+      "eps": "$1.60",
       "grossMargin": "52.5%",
       "revenue": "$10.5B",
       "beta": "2.40",
@@ -92,10 +92,10 @@
       "avgTarget": 254.86
     },
     "AAPL": {
-      "marketCap": "$4.78T",
+      "marketCap": "$4.91T",
       "trailingPE": "36.6x",
-      "forwardPE": "31.1x",
-      "eps": "$8.98",
+      "forwardPE": "31.9x",
+      "eps": "$9.23",
       "grossMargin": "48.8%",
       "revenue": "$478.8B",
       "beta": "1.07",
@@ -107,24 +107,24 @@
       "avgTarget": 350.33
     },
     "MSFT": {
-      "marketCap": "$3.26T",
-      "trailingPE": "22.9x",
-      "forwardPE": "18.1x",
+      "marketCap": "$3.36T",
+      "trailingPE": "23.6x",
+      "forwardPE": "18.7x",
       "eps": "$19.16",
       "grossMargin": "67.7%",
       "revenue": "$346.4B",
       "beta": "1.06",
       "debtEquity": "28.5%",
       "dividendYield": "89.0%",
-      "targetPrice": "$634.70",
+      "targetPrice": "$634.14",
       "low52": 349.2,
       "high52": 559.15,
-      "avgTarget": 634.7
+      "avgTarget": 634.14
     },
     "LITE": {
-      "marketCap": "$63.4B",
+      "marketCap": "$62.7B",
       "trailingPE": "虧損",
-      "forwardPE": "17.4x",
+      "forwardPE": "17.2x",
       "eps": "-$90.42",
       "grossMargin": "48.0%",
       "revenue": "$3.7B",
@@ -137,19 +137,19 @@
       "avgTarget": 1027.07
     },
     "SNDK": {
-      "marketCap": "$109.9B",
+      "marketCap": "$105.1B",
       "trailingPE": "6.2x",
-      "forwardPE": "2.7x",
-      "eps": "$15.64",
+      "forwardPE": "2.6x",
+      "eps": "$14.95",
       "grossMargin": "80.0%",
       "revenue": "$29.0B",
       "beta": "—",
       "debtEquity": "1.1%",
       "dividendYield": "—",
-      "targetPrice": "$223.07",
-      "low52": 26.75,
+      "targetPrice": "$220.45",
+      "low52": 28.32,
       "high52": 294.3,
-      "avgTarget": 223.07
+      "avgTarget": 220.45
     }
   }
 }
