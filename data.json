@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-21 14:48 TWN",
+  "updated": "2026-12-22 15:16 TWN",
   "stocks": {
     "NVDA": {
       "marketCap": "$3.39T",
-      "trailingPE": "14.8x",
+      "trailingPE": "15.2x",
       "forwardPE": "8.5x",
-      "eps": "$9.54",
+      "eps": "$9.31",
       "grossMargin": "74.9%",
       "revenue": "$361.8B",
       "beta": "2.32",
@@ -18,9 +18,9 @@
     },
     "TSLA": {
       "marketCap": "$1.55T",
-      "trailingPE": "414.0x",
-      "forwardPE": "182.6x",
-      "eps": "$0.95",
+      "trailingPE": "435.0x",
+      "forwardPE": "180.9x",
+      "eps": "$0.90",
       "grossMargin": "19.3%",
       "revenue": "$103.6B",
       "beta": "1.71",
@@ -32,9 +32,9 @@
       "avgTarget": 406.91
     },
     "AMD": {
-      "marketCap": "$848.8B",
-      "trailingPE": "109.6x",
-      "forwardPE": "29.1x",
+      "marketCap": "$835.7B",
+      "trailingPE": "107.9x",
+      "forwardPE": "28.6x",
       "eps": "$4.68",
       "grossMargin": "56.0%",
       "revenue": "$45.4B",
@@ -47,10 +47,10 @@
       "avgTarget": 643.13
     },
     "MU": {
-      "marketCap": "$911.7B",
-      "trailingPE": "7.8x",
+      "marketCap": "$904.5B",
+      "trailingPE": "7.2x",
       "forwardPE": "3.9x",
-      "eps": "$103.97",
+      "eps": "$110.86",
       "grossMargin": "84.6%",
       "revenue": "$183.2B",
       "beta": "2.46",
@@ -62,10 +62,10 @@
       "avgTarget": 1298.69
     },
     "AVGO": {
-      "marketCap": "$1.87T",
-      "trailingPE": "41.8x",
-      "forwardPE": "12.7x",
-      "eps": "$9.36",
+      "marketCap": "$1.91T",
+      "trailingPE": "42.9x",
+      "forwardPE": "13.0x",
+      "eps": "$9.31",
       "grossMargin": "74.1%",
       "revenue": "$106.5B",
       "beta": "1.50",
@@ -77,10 +77,10 @@
       "avgTarget": 502.07
     },
     "MRVL": {
-      "marketCap": "$157.6B",
-      "trailingPE": "109.5x",
+      "marketCap": "$157.3B",
+      "trailingPE": "110.0x",
       "forwardPE": "20.2x",
-      "eps": "$1.60",
+      "eps": "$1.59",
       "grossMargin": "52.5%",
       "revenue": "$10.5B",
       "beta": "2.40",
@@ -92,10 +92,10 @@
       "avgTarget": 254.86
     },
     "AAPL": {
-      "marketCap": "$4.91T",
-      "trailingPE": "36.6x",
-      "forwardPE": "31.9x",
-      "eps": "$9.23",
+      "marketCap": "$4.97T",
+      "trailingPE": "38.1x",
+      "forwardPE": "32.3x",
+      "eps": "$8.98",
       "grossMargin": "48.8%",
       "revenue": "$478.8B",
       "beta": "1.07",
@@ -107,9 +107,9 @@
       "avgTarget": 350.33
     },
     "MSFT": {
-      "marketCap": "$3.36T",
-      "trailingPE": "23.6x",
-      "forwardPE": "18.7x",
+      "marketCap": "$3.41T",
+      "trailingPE": "23.9x",
+      "forwardPE": "19.0x",
       "eps": "$19.16",
       "grossMargin": "67.7%",
       "revenue": "$346.4B",
@@ -122,7 +122,7 @@
       "avgTarget": 634.14
     },
     "LITE": {
-      "marketCap": "$62.7B",
+      "marketCap": "$62.5B",
       "trailingPE": "虧損",
       "forwardPE": "17.2x",
       "eps": "-$90.42",
@@ -137,10 +137,10 @@
       "avgTarget": 1027.07
     },
     "SNDK": {
-      "marketCap": "$105.1B",
-      "trailingPE": "6.2x",
+      "marketCap": "$104.6B",
+      "trailingPE": "5.9x",
       "forwardPE": "2.6x",
-      "eps": "$14.95",
+      "eps": "$15.64",
       "grossMargin": "80.0%",
       "revenue": "$29.0B",
       "beta": "—",
