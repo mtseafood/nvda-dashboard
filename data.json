@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25 15:20 TWN",
+  "updated": "2026-12-28 15:40 TWN",
   "stocks": {
     "NVDA": {
       "marketCap": "$3.40T",
@@ -28,7 +28,7 @@
       "dividendYield": "—",
       "targetPrice": "$407.37",
       "low52": 297.38,
-      "high52": 489.09,
+      "high52": 469.4,
       "avgTarget": 407.37
     },
     "AMD": {
